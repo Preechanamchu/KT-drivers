@@ -1,8 +1,8 @@
 {
   "latestVersion": "128.0.6613.84",
   "chromeVersion": "158",
-  "driverFileName": "128.0.6613.84.exe",
-  "downloadUrl": "https://raw.githubusercontent.com/Preechanamchu/KT-drivers/main/drivers/128.0.6613.84.exe",
-  "updatedAt": "2026-11-30",
+  "driverFileName": "128.exe",
+  "downloadUrl": "https://raw.githubusercontent.com/Preechanamchu/KT-drivers/main/drivers/128.exe",
+  "updatedAt": "2026-12-14",
   "description": "KT-Smart Automation ChromeDriver Repository Manifest"
 }

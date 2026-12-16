@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "app": "KT-Smart Automation",
+  "version": "3.4.0",
+  "publishedAt": "2026-12-16T05:47:50.510Z",
+  "notes": "อัพเดท การทำงานของเมืองไทย",
+  "mandatory": true,
+  "minVersion": "",
+  "fileName": "KT-Smart-Automation-Setup-3.4.0.exe",
+  "downloadUrl": "https://github.com/Preechanamchu/KTSmartAutomation/releases/download/program-v3.4.0/KT-Smart-Automation-Setup-3.4.0.exe",
+  "size": 143863808,
+  "sha256": "a4bddac6789f0b0c50d38bb5da66e3052c14859c76ed83c92ed6300f28c79dc8",
+  "releaseTag": "program-v3.4.0",
+  "releaseUrl": "https://github.com/Preechanamchu/KTSmartAutomation/releases/tag/program-v3.4.0",
+  "channel": "Preechanamchu/KTSmartAutomation"
+}
